@@ -168,6 +168,7 @@ jobs:
           ls -R .
 
       - name: Publish APT repo to Pages
+        if: github.repository == 'Tonwalter888/YouMod'
         uses: peaceiris/actions-gh-pages@v4
         with:
           personal_token: ${{ secrets.PAGES_TOKEN }}
